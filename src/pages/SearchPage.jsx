@@ -1,10 +1,17 @@
+<<<<<<< HEAD
 import { useSearchParams } from 'react-router-dom';
+=======
+>>>>>>> 08a7003ddf88b34b180e4ccdc5cde6b94a122e34
 import MovieCard from '../components/MovieCard.jsx';
 import { movies } from '../data/movies.js';
 
 export default function SearchPage() {
+<<<<<<< HEAD
   const [searchParams] = useSearchParams();
   const query = (searchParams.get('q') || '').trim();
+=======
+  const query = '';
+>>>>>>> 08a7003ddf88b34b180e4ccdc5cde6b94a122e34
 
   const results = query
     ? movies.filter((movie) =>
@@ -38,4 +45,8 @@ export default function SearchPage() {
       </div>
     </section>
   );
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 08a7003ddf88b34b180e4ccdc5cde6b94a122e34

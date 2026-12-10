@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 import { Link } from 'react-router-dom';
+=======
+>>>>>>> 08a7003ddf88b34b180e4ccdc5cde6b94a122e34
 import MovieCard from '../components/MovieCard.jsx';
 import { movies } from '../data/movies.js';
 
@@ -13,7 +16,11 @@ export default function HomePage() {
             Небольшая коллекция фильмов с поиском, жанрами
             и отдельными страницами для каждого фильма.
           </p>
+<<<<<<< HEAD
           <Link to="/movies" className="primary-btn">Открыть каталог</Link>
+=======
+          <a href="/movies" className="primary-btn">Открыть каталог</a>
+>>>>>>> 08a7003ddf88b34b180e4ccdc5cde6b94a122e34
         </div>
 
         <div className="hero-poster">
@@ -27,7 +34,11 @@ export default function HomePage() {
           <span className="eyebrow">EDITOR'S PICK</span>
           <h2>Популярное сейчас</h2>
         </div>
+<<<<<<< HEAD
         <Link to="/movies" className="text-link">Все фильмы →</Link>
+=======
+        <a href="/movies" className="text-link">Все фильмы →</a>
+>>>>>>> 08a7003ddf88b34b180e4ccdc5cde6b94a122e34
       </div>
 
       <div className="movie-grid">
@@ -37,4 +48,8 @@ export default function HomePage() {
       </div>
     </section>
   );
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 08a7003ddf88b34b180e4ccdc5cde6b94a122e34

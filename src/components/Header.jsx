@@ -1,4 +1,5 @@
 import { useState } from 'react';
+<<<<<<< HEAD
 import { NavLink, useNavigate } from 'react-router-dom';
 
 export default function Header() {
@@ -12,11 +13,20 @@ export default function Header() {
       navigate('/search?q=' + encodeURIComponent(trimmed));
       setQuery('');
     }
+=======
+
+export default function Header() {
+  const [query, setQuery] = useState('');
+
+  function handleSubmit(event) {
+    event.preventDefault();
+>>>>>>> 08a7003ddf88b34b180e4ccdc5cde6b94a122e34
   }
 
   return (
     <header className="header">
       <div className="header-inner">
+<<<<<<< HEAD
         <NavLink to="/" className="logo">
           <span className="logo-icon">▶</span>
           <span>MovieBox</span>
@@ -35,6 +45,17 @@ export default function Header() {
           <NavLink to="/contacts" className={({ isActive }) => 'nav-item' + (isActive ? ' active' : '')}>
             Контакты
           </NavLink>
+=======
+        <a href="/" className="logo">
+          <span className="logo-icon">▶</span>
+          <span>MovieBox</span>
+        </a>
+
+        <nav className="nav">
+          <a href="/" className="nav-item">Главная</a>
+          <a href="/movies" className="nav-item">Фильмы</a>
+          <a href="/about" className="nav-item">О проекте</a>
+>>>>>>> 08a7003ddf88b34b180e4ccdc5cde6b94a122e34
         </nav>
 
         <form className="search" onSubmit={handleSubmit}>
@@ -48,4 +69,8 @@ export default function Header() {
       </div>
     </header>
   );
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 08a7003ddf88b34b180e4ccdc5cde6b94a122e34

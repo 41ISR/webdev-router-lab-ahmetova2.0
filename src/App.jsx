@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { Routes, Route } from 'react-router-dom';
 import Layout from './components/Layout.jsx';
 import HomePage from './pages/HomePage.jsx';
@@ -23,3 +24,18 @@ export default function App() {
     </Routes>
   );
 }
+=======
+import Header from './components/Header.jsx';
+import HomePage from './pages/HomePage.jsx';
+
+export default function App() {
+  return (
+    <>
+      <Header />
+      <main className="content">
+        <HomePage />
+      </main>
+    </>
+  );
+}
+>>>>>>> 08a7003ddf88b34b180e4ccdc5cde6b94a122e34
